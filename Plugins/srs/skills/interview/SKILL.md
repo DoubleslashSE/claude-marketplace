@@ -45,13 +45,21 @@ Ask at most four at a time, with the AskUserQuestion tool where there is one, ot
 
 Take the most costly first, and what follows from an answer next: one answer often makes three questions needless and raises one new. When two answers do not fit together, say so at once and show both.
 
-Say now and then how much is left. Six to eight rounds are normal for a system of some size, two or three for a small tool. When they say "enough", or when the last round changed nothing important, stop: what is left becomes assumptions.
+Aim for about eight rounds in the whole interview, the stories and the two last steps included, and three or four for a small tool. More questions seldom bring out more, and they wear people down. So choose: a round that would not change much is not asked. Say now and then how much is left. When they say "enough", stop: what is left becomes assumptions.
 
-## 4. Show what you decided yourself
+## 4. Ask for the exceptions
+
+Rules come easily to people, exceptions do not: they have lived with them for so long that they no longer see them. Name the three to six most important things in this system (its customers, places, goods, animals, colleagues, agreements) and ask about them together, in one round:
+
+"Is there any customer, any place, any machine that you treat differently from the others? Why?"
+
+Use their own words for the things, and give an example of what you mean: somebody with an old price, somebody who has paid in advance, two that are easily mixed up, one that must be handled with care. Take what comes out into the rules, and ask what it means for money, messages and who may do what.
+
+## 5. Show what you decided yourself
 
 Before you write, list the ten or so decisions of yours that they would most likely object to, one line each, and ask only: "Is any of these wrong?" That is quick to read, and it is where silent guesses come to light.
 
-## 5. Write the specification
+## 6. Write the specification
 
 Follow `references/srs-template.md`. Write it to `srs.md` in the current folder, or where they want it.
 
@@ -63,7 +71,7 @@ Follow `references/srs-template.md`. Write it to `srs.md` in the current folder,
 
 When it is written, read each answer in `notes.md` once more and find its place in the text. An answer that is not there was asked for in vain.
 
-## 6. Hand over
+## 7. Hand over
 
 Tell them in a few lines what is in it, how many assumptions it rests on, and the two or three you are least sure of. Then what is best to do next, and why:
 
