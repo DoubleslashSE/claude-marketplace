@@ -59,6 +59,11 @@
       "source": "./Plugins/requirements-engineering",
       "description": "Interactively elicit, capture, and maintain software/system requirements as a living, traceable repository: SRS documents, MADR architecture decision records, a requirements traceability DAG, and an append-only decision ledger, with a validator that enforces atomic, verifiable, traceable requirements.",
       "version": "0.1.0"
+    },
+    {
+      "name": "srs",
+      "source": "./Plugins/srs",
+      "description": "From a short idea to a specification that Claude Code can build from: an interview, and a check by a fresh reader"
     }
   ]
 }

@@ -14,6 +14,7 @@ A collection of plugins for [Claude Code](https://claude.com/claude-code) that e
 | [infra](./Plugins/infra) | Infrastructure troubleshooting for diagnosing and resolving issues across GitHub Actions, Railway, Supabase, and Postgres | 1.0.0 |
 | [node-tdd](./Plugins/node-tdd) | Node.js Test-Driven Development with TypeScript support, SOLID principles, clean code practices, and functional patterns | 1.1.1 |
 | [requirements-engineering](./Plugins/requirements-engineering) | Interactively elicit and maintain software requirements as a living, traceable repository: SRS docs, MADR ADRs, a traceability DAG, and a decision ledger, with a validator enforcing atomic, verifiable requirements | 0.1.0 |
+| [srs](./Plugins/srs) | From a short idea to a specification that Claude Code can build from: `/srs:interview` and `/srs:check` | 1.0.0 |
 | [workshop-facilitator](./Plugins/workshop-facilitator) | Workshop facilitation for design thinking, brainstorming, and collaborative problem-solving sessions | 1.0.1 |
 
 ## Installation
@@ -36,6 +37,7 @@ Plugins/
 ├── infra/                   # Infrastructure troubleshooting
 ├── node-tdd/                # Node.js TDD plugin
 ├── requirements-engineering/ # Requirements elicitation, SRS, ADRs & traceability
+├── srs/                     # Interview for, and check of, a specification
 ├── workshop-facilitator/    # Workshop facilitation
 └── [future-plugins]/
 ```
