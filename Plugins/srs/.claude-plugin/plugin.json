@@ -1,0 +1,9 @@
+{
+  "name": "srs",
+  "description": "From a short idea to a specification that Claude Code can build from: an interview that asks only what the owner can decide, and a check by a fresh reader that finds what a builder would have to guess.",
+  "version": "1.0.0",
+  "author": {
+    "name": "DoubleslashSE",
+    "email": "info@doubleslash.se"
+  }
+}
